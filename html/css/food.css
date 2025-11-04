@@ -1,0 +1,29 @@
+.menu__cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.menu__card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #f7f7f7;
+  padding: 0 20px;
+  border-radius: 6px;
+  transition: all 0.3s linear;
+}
+.menu__card:hover {
+  background-color: #130f40;
+}
+/* Descendent(avlod) */
+.menu__card:hover .menu__title {
+  color: #fff;
+}
+/* Child(bolasi) */
+.menu__left > img {
+  height: 100px;
+}
+.menu__price {
+  color: #27ae60;
+}

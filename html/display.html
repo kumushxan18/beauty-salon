@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Display xossasi</title>
+    <style>
+      .box {
+        width: 1000px;
+        height: 100px;
+        background-color: blue;
+        display: none;
+      }
+      .heading2 {
+        background-color: crimson;
+      }
+      .to-block {
+        background-color: yellowgreen;
+        display: inline-block;
+        width: 500px;
+        height: 100px;
+      }
+      .paragraph {
+        background-color: orange;
+        display: inline;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HTML da ikki xil element turi bor -->
+    <!-- 1. Block elements (h1-h6, p, div, form, table) -->
+    <!-- 2. Inline elements (span, button, a, img, text-formatting elements(sub, sup, b, i, del)) -->
+    <!-- block elements => display: block; -->
+    <div class="box">
+      <h2 class="heading2">Heading 2 element</h2>
+    </div>
+    <!-- inline elements => display: inline; -->
+    <button>Click me mem memems</button>
+    <button>Submit</button>
+    <a class="to-block" href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <p class="paragraph">
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Animi eum
+      praesentium perferendis?
+    </p>
+  </body>
+</html>

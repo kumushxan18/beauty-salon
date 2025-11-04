@@ -1,0 +1,27 @@
+.pricing__title {
+    text-align: center;
+    font-size: 40px;
+}
+.pricing__cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+.pricing__card {
+    flex: 1;
+}
+.pricing__card--description {
+    color: gray;
+}
+.pricing__card--button {
+    background-color: gainsboro;
+    border-radius: 4px;
+    border: 1px solid gainsboro;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: all 1s linear;
+}
+.pricing__card--button:hover {
+    transform: scale(1.2);
+}

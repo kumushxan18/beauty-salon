@@ -1,0 +1,31 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.contact__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.contact__left,
+.contact__right {
+  flex: 1;
+}
+.contact__description {
+  color: gray;
+}
+.contact__input {
+  padding: 6px 10px;
+}
+.contact__button {
+  background-color: black;
+  color: white;
+  border-radius: 3px;
+  border: 1px solid black;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: all 1s ease-in-out;
+}
+.contact__button:hover {
+  opacity: 0.75;
+}

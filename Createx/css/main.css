@@ -1,0 +1,264 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap");
+/* Core styles */
+* {
+  font-family: "Lato", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s linear;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  max-width: 1230px;
+  margin: 0 auto;
+}
+.section__btn1 {
+  padding: 16px 40px;
+  border: none;
+  border-radius: 4px;
+  background-image: linear-gradient(to right, #ff3f3a, #f75e05);
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+.section__btn2 {
+  padding: 15px 40px;
+  border: 1px solid #ff3f3a;
+  border-radius: 4px;
+  background-color: transparent;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ff3f3a;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+.section__btn2:hover {
+  background-image: linear-gradient(to right, #ff3f3a, #f75e05);
+  color: #fff;
+}
+.section__title {
+  font-size: 46px;
+  line-height: 130%;
+  font-weight: 900;
+  color: #1e212c;
+}
+.section__subtitle {
+  font-weight: 700px;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+/* Hero background */
+.hero {
+  background-image: url("../images/hero-background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 1080px;
+}
+/* Header section styles */
+.header {
+  padding: 20px 0;
+}
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__left,
+.header__list,
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.header__link {
+  font-size: 16px;
+  font-weight: 700;
+  color: #424551;
+}
+.header__auth {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  color: #424551;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.header__profile {
+  width: 16.67px;
+  height: 17.92px;
+}
+/* Home section styles */
+.home {
+  padding: 96px 0;
+}
+.home__wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 96px;
+}
+.home__play {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 150%;
+  color: #1e212c;
+}
+.home__title {
+  font-size: 64px;
+  line-height: 130%;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #1e212c;
+  margin: 24px 0;
+}
+.home__btn2 {
+  margin-right: 24px;
+}
+/* Stats section styles */
+.stats {
+  padding: 64px 0;
+}
+.stats__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.stats__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.stats__circle {
+  width: 8px;
+  height: 8px;
+  background-color: #ff3f3a;
+  border-radius: 50%;
+}
+.stats__description {
+  font-size: 16px;
+  line-height: 160%;
+  font-weight: 400;
+  color: #1e212c;
+}
+/* About section styles */
+.about {
+  background-image: url("../images/about-background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 128px 0;
+}
+.about__wrapper {
+  display: flex;
+  align-items: center;
+  gap: 96px;
+}
+.about__title {
+  margin: 8px 0 24px 0;
+}
+.about__item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.about__btn {
+  margin-top: 32px;
+}
+/* Courses section styles */
+.courses {
+  margin-bottom: 128px;
+}
+.courses__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 48px;
+}
+.courses__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.courses__card {
+  width: calc((1230px - 24px) / 2);
+  display: flex;
+  align-items: center;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 4px;
+}
+.courses__card--right {
+  padding: 24px;
+}
+.courses__card--title {
+  font-size: 20px;
+  line-height: 150%;
+  color: #1e212c;
+  font-weight: 700;
+  margin: 20px 0;
+}
+.courses__card--text {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  color: #787a80;
+}
+.courses__price {
+  color: #ff4242;
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 700;
+}
+.courses__category {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 150%;
+  color: #fff;
+  padding: 1px 8px;
+  border-radius: 4px;
+}
+.courses__category1,
+.courses__category4 {
+  background-color: #03cea4;
+}
+.courses__category2,
+.courses__category5 {
+  background-color: #5a87fc;
+}
+.courses__category3 {
+  background-color: #f89828;
+}
+.courses__category6 {
+  background-color: #f52f6e;
+}
+/* Benefits section styles */
+.benefits__content {
+  text-align: center;
+}
+.benefits__tabs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 64px 0;
+}
+.benefits__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 96px;
+}

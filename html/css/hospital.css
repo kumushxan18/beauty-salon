@@ -1,0 +1,42 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+#hospital {
+  background-color: lightblue;
+}
+.hospital__container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.hospital__subtitle {
+  color: green;
+}
+.hospital__title {
+  color: crimson;
+}
+.hospital__paragraph {
+  color: darkgreen;
+}
+.hospital__button {
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  border: 1px solid darkgreen;
+  padding: 10px;
+}
+.stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: crimson;
+}

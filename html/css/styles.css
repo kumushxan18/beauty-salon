@@ -1,0 +1,35 @@
+.cities {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 5px;
+}
+.city__london {
+    background-color: bisque;
+    padding: 10px;
+    border-radius: 10px;
+}
+.city__tashkent {
+    background-color: yellowgreen;
+    padding: 10px;
+    border-radius: 10px;
+}
+.city__moscow {
+    background-color: lightblue;
+    padding: 10px;
+    border-radius: 10px;
+}
+.blue__eyes {
+    color: blue;
+}
+.dgreen__eyes {
+    color: darkgreen;
+}
+.messangers {
+    color: crimson;
+}
+.about__us {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}

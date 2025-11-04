@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Specificity(O'ziga-xoslik)</title>
+    <style>
+        /* !important > Inline styles > ID Selector > Class selector > Element selector */
+        h2 {
+            color: crimson;
+        }
+        .heading__2 {
+            color: blue;
+        }
+        #heading2 {
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="color: green;" id="heading2" class="heading__2">CSS ning o'ziga xos qoidalari</h2>
+</body>
+</html>

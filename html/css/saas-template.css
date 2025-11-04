@@ -1,0 +1,33 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.pricing {
+  text-align: center;
+}
+.pricing__subtitle {
+  color: #ec4899;
+}
+.pricing__description {
+  color: gray;
+}
+.pricing__cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.pricing__card {
+  flex: 1;
+  border: 1px solid gray;
+  padding: 24px;
+  border-radius: 6px;
+}
+.pricing__card--box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pricing__card--list {
+  list-style-type: none;
+}

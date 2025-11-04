@@ -1,0 +1,18 @@
+/* Styles */
+* {
+    margin: 0;
+}
+#link {
+    background-color: darkcyan;
+    color: orange;
+}  
+
+/* Comment(Izoh) */
+/* CSS Selectors */
+/* 1. Class Selector => .test */
+/* 2. ID Selector => #heading */
+/* 3. Element(tag) selector => input */
+/* 4. Universal selector => * */
+img {
+    height: 40px;
+}

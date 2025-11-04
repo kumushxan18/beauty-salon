@@ -1,0 +1,12 @@
+#heading-2 {
+    color: crimson;
+    text-align: center;
+}
+#heading-3 {
+    color: yellowgreen;
+    text-align: center;
+    background-color: blue;
+}
+.paragraph {
+    background-color: lightblue;
+}

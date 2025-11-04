@@ -1,0 +1,70 @@
+/* Google fonts */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+/* Core styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.section__title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0f241d;
+}
+/* Services section styles */
+.services__top {
+  text-align: center;
+  width: 523px;
+  margin: 0 auto;
+}
+.services__description {
+  margin-top: 12px;
+  font-size: 18px;
+  line-height: 1.25;
+}
+.services__text {
+  color: #69b99d;
+}
+/* Clients section styles */
+.clients__top {
+  margin: 32px 0;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.clients__title {
+  width: 480px;
+}
+.clients__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+.clients__card {
+  padding: 48px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  border-radius: 4px;
+}
+.clients__description {
+  font-size: 16px;
+  color: #0f241d;
+}
+.clients__description > i {
+  color: #69b99d;
+}
+.clients__info {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.clients__name {
+  color: #767676;
+}

@@ -1,0 +1,30 @@
+#login {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aquamarine;
+}
+.login__form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+}
+.login__button {
+    background-color: darkgreen;
+    width: 100%;
+    border: 1px solid green;
+    color: white;
+    border-radius: 3px;
+    padding: 8px 0;
+    cursor: pointer;
+    transition: all 1s ease-in;
+}
+.login__button:hover {
+    background-color: aqua;
+    border-color: aquamarine;
+    transform: scale(1.1);
+}
+.login__input {
+    padding: 6px;
+}

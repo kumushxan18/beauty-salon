@@ -1,0 +1,33 @@
+#signin {
+    background-color: lightblue;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.signin__title {
+    color: crimson;
+}
+.signin__container {
+    background-color: yellowgreen;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.signin__button {
+    width: 100%;
+    background-color: darkcyan;
+    border: 1px solid darkcyan;
+    color: white;
+    border-radius: 4px;
+    padding: 4px 0;
+    cursor: pointer;
+    transition: all 1s ease-in-out;
+}
+.signin__button:hover {
+    background-color: lightcyan;
+    color: black;
+    transform: scale(0.75);
+}

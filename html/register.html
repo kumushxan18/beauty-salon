@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Register page</title>
+</head>
+<body>
+    <form action="./server.php">
+        <h2>Registration Form</h2>
+        <label for="name">Enter Name</label>
+        <input type="text" id="name" name="name">
+        <br> <br>
+        <label for="password">Enter password</label>
+        <input type="password" id="password" name="password">
+        <br> <br>
+        <label for="address">Enter address</label>
+        <textarea name="address" id="address" rows="3"></textarea>
+        <h3>Select game</h3>
+        <input type="checkbox" id="hockey" name="game1" value="hockey">
+        <label for="hockey">Hockey</label>
+        <br>
+        <input type="checkbox" id="football" name="game2" value="football">
+        <label for="football">Football</label>
+        <br>
+        <input type="checkbox" id="badminton" name="game3" value="badminton">
+        <label for="badminton">Badminton</label>
+        <br> <br>
+        <h3>Gender</h3>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <br> <br>
+        <select name="age" id="age">
+            <option>Select</option>
+            <option value="15">15-age</option>
+            <option value="16">16-age</option>
+            <option value="17">17-age</option>
+            <option value="18">18-age</option>
+            <option value="19">19-age</option>
+            <option value="20">20-age</option>
+        </select>
+        <br> <br>
+        <select name="country">
+            <option>Country</option>
+            <option value="uzb">Uzbekistan</option>
+            <option value="usa">United States America</option>
+            <option value="uk">United Kingdom</option>
+            <option value="kor">Korean</option>
+            <option value="rus">Russian</option>
+        </select>
+        <br> <br>
+        <label for="photo">Select photo</label>
+        <input type="file" id="photo" name="photo">
+        <br> <br>
+        <button type="button">Click me</button>
+        <button type="reset">Reset</button>
+        <button type="submit">Submit Form</button>
+    </form>
+</body>
+</html>
